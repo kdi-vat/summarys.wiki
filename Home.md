@@ -8,6 +8,7 @@
   + [HTML5](#HTML5)
   + [CSS](#CSS)
   + [Javascript](#Javascript)
+  + [团队编码风格](#团队编码风格)
 * [前端性能](#前端性能)
 
 ## 基础规范
@@ -61,6 +62,13 @@
 ### Javascript
 
 #### 详见 [Javascript 编码规范](https://github.com/kdi-vat/summarys/wiki/Javascript-%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83)
+
+### 团队编码风格
+
+项目编码前需统一团队格式化工具及规则，用工具统一风格。相关配置文件应集成进项目，而不是配置在ide中。
+建议采用 `ESLint + Prettier` 或 `TSLint + Prettier` 统一风格。
+
+待补充...
 
 
 
