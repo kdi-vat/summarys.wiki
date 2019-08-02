@@ -5,6 +5,7 @@
 * [基础规范](#HTML5)
   + [HTML5](#HTML5)
   + [CSS](#CSS)
+  + [Javascript](#Javascript)
 * [前端性能](#前端性能)
 
 ## 基础规范
@@ -30,3 +31,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ```
 根据具体需求按需选择,可参看：[cool-head](https://github.com/hzlzh/cool-head)
+
+
+### CSS
+
+参考：[**css guide**](http://zoomzhao.github.io/code-guide/#css-syntax)
+
+### Javascript
+
