@@ -109,6 +109,25 @@
 4. 事件绑定
 5. 网页流量分析，以及其他第三方脚本等
 
+### 缓存机制
+
+设置缓存策略，相关header字段：Cache-Control, Expires, Last-Modified, ETag
+静态资源添加版本号或hash值
+
+### react & webpack
+* 拆分基础框架库并缓存
+* 使用 `SplitChunksPlugin` 自动拆分业务基础库
+* Code Splitting
+* `React.Lazy()` & `Suspense`
+* `React.PureComponent` & `React.Memo`
+* `shouldComponentUpdate` 优化
+* `useMemo` & `useCallback`
+
+
+
+
+
+
 
 
 
