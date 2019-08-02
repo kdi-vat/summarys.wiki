@@ -39,3 +39,4 @@
 
 ### Javascript
 
+###详见 [Javascript 编码规范](https://github.com/kdi-vat/summarys/wiki/Javascript-%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83)
