@@ -54,6 +54,16 @@
 
 详见：[**css guide**](http://zoomzhao.github.io/code-guide/#css-syntax)
 
+参考：
++ [css guide lines](http://cssguidelin.es/)
++ [通用 CSS 笔记、建议与指导](https://github.com/chadluo/CSS-Guidelines/blob/master/README.md)
+
 ### Javascript
 
 #### 详见 [Javascript 编码规范](https://github.com/kdi-vat/summarys/wiki/Javascript-%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83)
+
+
+
+
+
+
