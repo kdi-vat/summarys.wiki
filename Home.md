@@ -96,7 +96,10 @@
 
 #### 减少重绘重排
 
-#### debounce & throttle
++ debounce & throttle
++ 批量操作
++ 缓存元素进行处理
++ 复杂动画脱离文档流
 
 #### 优化Javascript执行
 优先级如下：
