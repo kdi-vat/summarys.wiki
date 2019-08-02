@@ -3,8 +3,8 @@
 ## 目录
 
 * [基础规范](#HTML5)
- + [HTML5](#HTML5)
-
+  + [HTML5](#HTML5)
+  + [CSS](#CSS)
 * [前端性能](#前端性能)
 
 ## 基础规范
@@ -16,3 +16,17 @@
 ```
 <!DOCTYPE html>
 ```
+#### 字符编码
+
+标记必须通过UTF-8编码
+```
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+```
+
+#### Meta 的使用
+```
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta http-equiv="Cache-Control" content="max-age=7200" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+根据具体需求按需选择,可参看：[cool-head](https://github.com/hzlzh/cool-head)
