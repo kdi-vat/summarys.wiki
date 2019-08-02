@@ -14,7 +14,6 @@
   + [浏览器渲染](#浏览器渲染)
   + [缓存机制](#缓存机制)
   * [react & webpack](#缓存机制)
-  + [待补充](#待补充)
 
 ## 基础规范
 ### HTML5
@@ -129,11 +128,6 @@
 * `shouldComponentUpdate` 优化
 * `useMemo` & `useCallback`
 
-### 待补充
-* http2
-* websocket
-* WebAssembly
-* ...
 
 
 
