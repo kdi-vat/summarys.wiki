@@ -10,6 +10,11 @@
   + [Javascript](#Javascript)
   + [团队编码风格](#团队编码风格)
 * [前端性能优化](#前端性能优化)
+  + [静态资源](#静态资源)
+  + [浏览器渲染](#浏览器渲染)
+  + [缓存机制](#缓存机制)
+  * [react & webpack](#缓存机制)
+  + [待补充](#待补充)
 
 ## 基础规范
 ### HTML5
@@ -118,13 +123,17 @@
 * 拆分基础框架库并缓存
 * 使用 `SplitChunksPlugin` 自动拆分业务基础库
 * Code Splitting
+* 使用 Key
 * `React.Lazy()` & `Suspense`
 * `React.PureComponent` & `React.Memo`
 * `shouldComponentUpdate` 优化
 * `useMemo` & `useCallback`
 
-
-
+### 待补充
+* http2
+* websocket
+* WebAssembly
+* ...
 
 
 
