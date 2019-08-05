@@ -14,6 +14,8 @@
   + [浏览器渲染](#浏览器渲染)
   + [缓存机制](#缓存机制)
   * [react & webpack](#缓存机制)
+* [Web安全](#Web安全)
+  + [XSS](#XSS)
 
 ## 基础规范
 ### HTML5
@@ -95,7 +97,7 @@
 
 #### 加载过程优化
 + 不要在HTML中写内联脚本 <script> 块
-+ CSS 必须放在文档的 <head> 部分, Javascript 放在 </body> 标签的前面
++ CSS 必须放在文档的 `<head>` 部分, Javascript 放在 `</body>` 标签的前面
 + 预加载策略
 
 #### 减少重绘重排
@@ -116,6 +118,7 @@
 ### 缓存机制
 
 设置缓存策略，相关header字段：Cache-Control, Expires, Last-Modified, ETag
+
 静态资源添加版本号或hash值
 
 ### react & webpack
@@ -129,8 +132,14 @@
 * `useMemo` & `useCallback`
 
 
+## Web安全
 
-
+### XSS
+防御措施
+* 过滤特殊字符、编码
+* 使用 HTTP 头指定类型
+在服务端使用 HTTP的 Content-Security-Policy 头部来指定策略，或者在前端设置 meta 标签
+```Content-Security-Policy: default-src 'self'```
 
 
 
