@@ -162,7 +162,11 @@ Content-Security-Policy: default-src 'self'
 ### 数据通道安全
 https
 
-### 
+### 浏览器安全
+* 代码层面的压缩混淆
+* 划分权限显示与否不要使用 `display`, `visible`, `opacity` 
+* `localStorage` 和 `sessionStorage` 禁止存储系统敏感信息（或加密存储）
+
 
 
 
