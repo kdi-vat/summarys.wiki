@@ -139,7 +139,15 @@
 * 过滤特殊字符、编码
 * 使用 HTTP 头指定类型
 在服务端使用 HTTP的 Content-Security-Policy 头部来指定策略，或者在前端设置 meta 标签
-```Content-Security-Policy: default-src 'self'```
+
+```
+Content-Security-Policy: default-src 'self'
+```
+
+```
+<meta http-equiv="Content-Security-Policy" content="form-action 'self';">
+```
+
 
 
 
