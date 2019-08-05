@@ -16,6 +16,9 @@
   * [react & webpack](#缓存机制)
 * [Web安全](#Web安全)
   + [XSS](#XSS)
+  + [CSRF](#CSRF)
+  + [数据通道安全](#数据通道安全)
+  + [浏览器安全](#浏览器安全)
 
 ## 基础规范
 ### HTML5
@@ -136,9 +139,10 @@
 
 ### XSS
 防御措施
-* 过滤特殊字符、编码
-* 使用 HTTP 头指定类型
-在服务端使用 HTTP的 Content-Security-Policy 头部来指定策略，或者在前端设置 meta 标签
+* 过滤特殊字符、编码、转义
+* 页面输入限制长度特殊字符等
+* 使用 HTTP 头指定类型(Content Security Policy)
+在服务端使用 HTTP的 `Content-Security-Policy` 头部来指定策略，或者在前端设置 meta 标签
 
 ```
 Content-Security-Policy: default-src 'self'
@@ -148,7 +152,17 @@ Content-Security-Policy: default-src 'self'
 <meta http-equiv="Content-Security-Policy" content="form-action 'self';">
 ```
 
+### CSRF
+防御措施
+* 验证码
+* 检查referer字段
+* 使用Token
+* 对 Cookie 设置 `SameSite` 属性
 
+### 数据通道安全
+https
+
+### 
 
 
 
